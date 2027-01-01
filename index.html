@@ -95,10 +95,10 @@ function skin(c0,c1,c2,{w:W=2048,h:S=2048,font=17,a='rgba(255,214,220,.34)',b='r
   g.fillStyle=gr;g.fillRect(0,0,W,S);
   // yüzeyin tamamı küçücük, sık dizilmiş yazılar
   g.font=`bold ${font}px Georgia,serif`;g.textBaseline='top';
-  const step=g.measureText('hülya ').width;
+  const step=g.measureText('hilmi ').width;
   for(let y=0,n=0;y<S;y+=font*.95,n++)for(let x=-(n*font%step);x<W;x+=step){
     g.fillStyle=n%2?a:b;
-    g.fillText('hülya',x,y);
+    g.fillText('hilmi',x,y);
   }
   const t=new THREE.CanvasTexture(c);t.anisotropy=R.capabilities.getMaxAnisotropy();return t;
 }
